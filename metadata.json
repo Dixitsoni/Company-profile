@@ -1,0 +1,6 @@
+{
+  "name": "ApexCorp - Professional Corporate Company Presentation Portal",
+  "description": "A modern, clean, and elegant professional corporate website designed for company presentation, services showcase, leadership profile, interactive inquiry & quote requests, and company profile customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
